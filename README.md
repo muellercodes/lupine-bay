@@ -4,6 +4,8 @@ A kid-friendly open-world driving game set in a small Maine harbor town. It runs
 
 Play it: https://muellercodes.github.io/lupine-bay/
 
+The newer version, built in Unity on the real map of Belfast, Maine, with touch controls for phones: https://muellercodes.github.io/lupine-bay/unity/
+
 Every parked car in town is yours to borrow. There are 15 to try, including a monster truck, a school bus, a fire truck, a police cruiser, an ice cream truck and a go-kart. Nobody can get hurt: traffic stops for people and pedestrians jump out of the way.
 
 ## Things to do
