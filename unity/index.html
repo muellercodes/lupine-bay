@@ -25,13 +25,13 @@
     <small id="note">Loading the town. The first time takes a minute.<br>On a phone, hold it sideways.</small>
     <small><a href="../">Not loading? Play the simple version.</a></small>
   </div>
-  <script src="Build/e2bc9713018338033db3d13c3a1df25e.loader.js"></script>
+  <script src="Build/7a4d767ccf7cb476fa9a45a55ce8cb2b.loader.js"></script>
   <script>
     var canvas = document.querySelector("#unity-canvas");
     var config = {
-      dataUrl: "Build/29004325dfb429362d2f925324f94264.data.unityweb",
-      frameworkUrl: "Build/7b8e04956a38f3135922bec3cea289a3.framework.js.unityweb",
-      codeUrl: "Build/14c43ff54d7ca04e64dc750d175f12ce.wasm.unityweb",
+      dataUrl: "Build/1451c04fa6cb5c678e8c45f56df2e2dd.data.unityweb",
+      frameworkUrl: "Build/8867d74ee5605f7918eecb7ea327e2b0.framework.js.unityweb",
+      codeUrl: "Build/69b80c5e22307e26db3a0e9f39f24bd0.wasm.unityweb",
       streamingAssetsUrl: "StreamingAssets",
       companyName: "Mueller Studio",
       productName: "Lupine Bay",
@@ -43,7 +43,8 @@
     var note = document.querySelector("#note");
     createUnityInstance(canvas, config, function (progress) {
       document.querySelector("#bar").style.width = Math.round(progress * 100) + "%";
-    }).then(function () {
+    }).then(function (game) {
+      window.lupineBay = game;   // so the page, or a test, can talk to the game: lupineBay.SendMessage("Game", "GoTo", "Boston")
       document.querySelector("#loading").style.display = "none";
       canvas.focus();
     }).catch(function (message) {
